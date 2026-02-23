@@ -21,3 +21,8 @@ quetions:
 
 ✔ Do you want to enable Server-Side Rendering (SSR) 
 and Static Site Generation (SSG/Prerendering)? 
+
+javascript
+------------------
+ it is also called Ecmasprit ES6
+ .JS javascript is loosely coupled
